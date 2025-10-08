@@ -1,0 +1,299 @@
+{
+    "DESCRIPTION": "Il menù che compare quando premi tasto destro sul un oggetto nel grafico",
+    "widgets": [
+        {
+            "pos-x": 0,
+            "pos-y": 0,
+            "size-x": 222,
+            "size-y": 225,
+            "texture": "graph objects panel",
+            "priority": -1,
+            "name": "background",
+            "type": "Image"
+        },
+
+
+        {
+            "pos-x": 24,
+            "pos-y": 25,
+            "size-x": 24,
+            "size-y": 24,
+            "color": [0,0,0],
+            "name": "object color displayer",
+            "priority": 1,
+            "type": "RoundColorDisplayer"
+        },
+        {
+            "pos-x": 210,
+            "pos-y": -3,
+            "size-x": 230,
+            "size-y": 230,
+            "name": "object color picker",
+            "enabled": false,
+            "priority": 1,
+            "type": "ColorPicker"
+        },
+        {
+            "pos-x": 16,
+            "pos-y": 20,
+            "size-x":  190,
+            "size-y": 36,
+            "textures": "graph object panel color button",
+            "name": "color button",
+            "type": "Button"
+        },
+
+
+        {
+            "pos-x": 23,
+            "pos-y": 62,
+            "size-x": 20,
+            "size-y": 24,
+            "texture": "label toggle icon",
+            "name": "label toggle icon",
+            "priority": 1,
+            "type": "Image"
+        },
+        {
+            "pos-x": 16,
+            "pos-y": 57,
+            "size-x": 190,
+            "size-y": 36,
+            "textures": "graph object panel label toggle button",
+            "name": "label toggle button",
+            "type": "Button"
+        },
+
+
+        {
+            "pos-x": 24,
+            "pos-y": 99,
+            "size-x": 24,
+            "size-y": 24,
+            "priority": 1,
+            "name": "opacity displayer",
+            "color": [0,0,0,0],
+            "type": "RoundColorDisplayer"
+        },
+        {
+            "pos-x": 16,
+            "pos-y": 94,
+            "size-x": 190,
+            "size-y": 36,
+            "textures": "graph object panel opacity tickbox",
+            "name": "opacity button",
+            "type": "TickBox"
+        },
+
+        {
+            "pos-x": 210,
+            "pos-y": 91,
+            "size-x": 326,
+            "size-y": 78,
+            "texture": "graph object panel submenu background",
+            "name": "opacity submenu background",
+            "enabled": false,
+            "priority": 0,
+            "type": "Image"
+        },
+        {
+            "pos-x": 229,
+            "pos-y": 99,
+            "size-x": 296,
+            "size-y": 23,
+            "name": "opacity selector",
+            "enabled": false,
+            "type": "OpacitySelector",
+            "priority": 1,
+            "value": 255
+        },
+        {
+            "pos-x": 226,
+            "pos-y": 131,
+            "size-x": 57,
+            "size-y": 21,
+            "name": "opacity textbox",
+            "priority": 1,
+            "enabled": false,
+            "max-length": 3,
+            "texture": "graph object panel textbox",
+            "numeric": true,
+            "type": "TextBox"
+        },
+        {
+            "pos-x": 287,
+            "pos-y": 131,
+            "size-x": 22,
+            "size-y": 20,
+            "name": "% symbol",
+            "content": "%",
+            "enabled": false,
+            "type": "Text"
+        },
+
+        {
+            "pos-x": 343,
+            "pos-y": 128,
+            "size-x": 80,
+            "size-y": 28,
+            "name": "opacity submenu confirm button",
+            "content": "Confirm",
+            "font": "Corbel",
+            "color-red": 235,
+            "color-green": 235,
+            "color-blue": 235,
+            "enabled": false,
+            "priority": 1,
+            "type": "TextButton"
+        },
+        {
+            "pos-x": 433,
+            "pos-y": 128,
+            "size-x": 80,
+            "size-y": 28,
+            "name": "opacity submenu cancel button",
+            "content": "Cancel",
+            "font": "Corbel",
+            "color-red": 235,
+            "color-green": 235,
+            "color-blue": 235,
+            "enabled": false,
+            "priority": 1,
+            "type": "TextButton"
+        },
+
+
+
+        {
+            "pos-x": 16,
+            "pos-y": 131,
+            "size-x": 190,
+            "size-y": 36,
+            "textures": "graph object panel thickness tickbox",
+            "name": "thickness button",
+            "type": "TickBox"
+        },
+        {
+            "pos-x": 210,
+            "pos-y": 128,
+            "size-x": 326,
+            "size-y": 78,
+            "texture": "graph object panel submenu background",
+            "name": "thickness submenu background",
+            "enabled": false,
+            "priority": 0,
+            "type": "Image"
+        },
+        {
+            "pos-x": 229,
+            "pos-y": 136,
+            "size-x": 296,
+            "size-y": 23,
+            "name": "thickness slider",
+            "enabled": false,
+            "priority": 1,
+            "value": 2,
+            "max-val": 5,
+            "min-val": 1,
+            "discrete": true,
+            "type": "Slider"
+        },
+        {
+            "pos-x": 226,
+            "pos-y": 168,
+            "size-x": 57,
+            "size-y": 21,
+            "name": "thickness textbox",
+            "priority": 1,
+            "enabled": false,
+            "max-length": 1,
+            "text": "2",
+            "texture": "graph object panel textbox",
+            "type": "TextBox"
+        },
+        {
+            "pos-x": 287,
+            "pos-y": 168,
+            "size-x": 22,
+            "size-y": 20,
+            "name": "thickness px text",
+            "content": "px",
+            "enabled": false,
+            "type": "Text"
+        },
+        {
+            "pos-x": 343,
+            "pos-y": 168,
+            "size-x": 80,
+            "size-y": 28,
+            "name": "thickness submenu confirm button",
+            "content": "Confirm",
+            "font": "Corbel",
+            "color-red": 235,
+            "color-green": 235,
+            "color-blue": 235,
+            "enabled": false,
+            "priority": 1,
+            "type": "TextButton"
+         },
+        {
+            "pos-x": 433,
+            "pos-y": 168,
+            "size-x": 80,
+            "size-y": 28,
+            "name": "thickness submenu cancel button",
+            "content": "Cancel",
+            "font": "Corbel",
+            "color-red": 235,
+            "color-green": 235,
+            "color-blue": 235,
+            "enabled": false,
+            "priority": 1,
+            "type": "TextButton"
+        },
+
+
+        {
+            "pos-x": 16,
+            "pos-y": 168,
+            "size-x": 190,
+            "size-y": 36,
+            "textures": "graph object panel stroke tickbox",
+            "name": "stroke button",
+            "type": "TickBox"
+        },
+        {
+            "pos-x": 210,
+            "pos-y": 165,
+            "size-x": 326,
+            "size-y": 78,
+            "texture": "graph object panel submenu background",
+            "name": "stroke submenu background",
+            "enabled": false,
+            "priority": 0,
+            "type": "Image"
+        },
+        {
+            "pos-x": 210,
+            "pos-y": 165,
+            "size-x": 164,
+            "size-y": 40,
+            "name": "stroke type droplist",
+            "type": "DropDownImageList",
+            "priority": 1,
+            "enabled": false,   
+            "entries-names": [
+                "CONTINUOUS_LINE",
+                "SEGMENTED_LINE",
+                "CIRCLED"
+            ],
+            "entries-textures": [
+                "continuous line icon",
+                "segmented line icon",
+                "pointed line icon"
+            ]
+        }
+
+
+    ]
+}

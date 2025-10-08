@@ -1,0 +1,249 @@
+[
+    {
+        "name": "graph entrylist background",
+        "source": "graph_entrylist_background.png",
+        "type": "Texture"
+    },
+    {
+        "name": "textbox",
+        "source": "textbox.png",
+        "type": "Texture"
+    },
+    {
+        "name": "scroller button vertical",
+        "source": "scroller_button_vertical.png",
+        "type": "SpriteSheet",
+        "sprite-width": 8,
+        "sprite-height": 85
+    },
+    {
+        "name": "scroller button vertical",
+        "source": "scroller_button_horizontal.png",
+        "type": "SpriteSheet",
+        "sprite-width": 85,
+        "sprite-height": 8
+    },
+    {
+        "name": "entry add button",
+        "source": "entry_add_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 392,
+        "sprite-height": 64
+    },
+    {
+        "name": "entry delete button",
+        "source": "entry_delete_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 16,
+        "sprite-height": 16
+    },
+    {
+        "name": "pop up box background",
+        "source": "pop_up_box.png",
+        "type": "Texture"
+    },
+    {
+        "name": "default tickbox",
+        "source": "default_tickbox.png",
+        "type": "SpriteSheet",
+        "sprite-width": 52,
+        "sprite-height": 52
+    },
+    {
+        "name": "color palette",
+        "source": "color_palette.png",
+        "type": "Texture"
+    },
+    {
+        "name": "warning",
+        "source": "warning.png",
+        "type": "Texture"
+    },
+    {
+        "name": "pane toggle tickbox",
+        "source": "pane_toggle_tickbox.png",
+        "type": "SpriteSheet",
+        "sprite-width": 12,
+        "sprite-height": 132
+    },
+    {
+        "name": "options menu background",
+        "source": "options_menu_background.png",
+        "type": "Texture"
+    },
+    {
+        "name": "options toggle tickbox",
+        "source": "options_toggle_tickbox.png",
+        "type": "SpriteSheet",
+        "sprite-width": 132,
+        "sprite-height": 12
+    },
+    {
+        "name": "save button",
+        "source": "save_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "file open button",
+        "source": "file_open_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "settings button",
+        "source": "settings_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "screenshot button",
+        "source": "screenshot_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "accept button",
+        "source": "accept_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 60,
+        "sprite-height": 60
+    },
+    {
+        "name": "cancel button",
+        "source": "cancel_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 60,
+        "sprite-height": 60
+    },
+    {
+        "name": "window icon",
+        "source": "icon.png",
+        "type": "Texture"
+    },
+    {
+        "name": "undo button",
+        "source": "undo_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "redo button",
+        "source": "redo_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 80,
+        "sprite-height": 80
+    },
+    {
+        "name": "slider extremes",
+        "source": "slider_extremes.png",
+        "type": "SpriteSheet",
+        "sprite-width": 23,
+        "sprite-height": 41
+    },
+    {
+        "name": "slider handle",
+        "source": "slider_handle.png",
+        "type": "Texture"
+    },
+    {
+        "name": "settings menu background",
+        "source": "settings_menu_background.png",
+        "type": "Texture"
+    },
+    {
+        "name": "close button",
+        "source": "close_button.png",
+        "type": "SpriteSheet",
+        "sprite-width": 216,
+        "sprite-height": 54
+    },
+    {
+        "name": "dropdownlist state markers",
+        "source": "dropdownlist_state_marker.png",
+        "type": "SpriteSheet",
+        "sprite-width": 37,
+        "sprite-height": 41
+    },
+    {
+        "source": "graph_objects_panel.png",
+        "name": "graph objects panel",
+        "type": "Texture"
+    },
+    {
+        "source": "GraphObjectPanel\\label_toggle_icon.png",
+        "name": "label toggle icon",
+        "type": "Texture"
+    },
+    {
+        "source": "GraphObjectPanel\\color_button.png",
+        "name": "graph object panel color button",
+        "type": "SpriteSheet",
+        "sprite-width": 190,
+        "sprite-height": 36
+    },
+    {
+        "source": "GraphObjectPanel\\label_toggle_button.png",
+        "name": "graph object panel label toggle button",
+        "type": "SpriteSheet",
+        "sprite-width": 190,
+        "sprite-height": 36
+    },
+    {
+        "source": "GraphObjectPanel\\opacity_tickbox.png",
+        "name": "graph object panel opacity tickbox",
+        "type": "SpriteSheet",
+        "sprite-width": 190,
+        "sprite-height": 36
+    },
+    {
+        "source": "GraphObjectPanel\\thickness_tickbox.png",
+        "name": "graph object panel thickness tickbox",
+        "type": "SpriteSheet",
+        "sprite-width": 190,
+        "sprite-height": 36
+    },
+    {
+        "source": "GraphObjectPanel\\stroke_tickbox.png",
+        "name": "graph object panel stroke tickbox",
+        "type": "SpriteSheet",
+        "sprite-width": 190,
+        "sprite-height": 36
+    },
+    {
+        "source": "opacity_selector.png",
+        "name": "opacity selector",
+        "type": "Texture"
+    },
+    {
+        "source": "opacity_selector_marker.png",
+        "name": "opacity selector marker",
+        "type": "Texture"
+    },
+    {
+        "source": "GraphObjectPanel\\graph_object_panel_submenu.png",
+        "name": "graph object panel submenu background",
+        "type": "Texture"
+    },
+    {
+        "source": "GraphObjectPanel\\graph_object_panel_textbox.png",
+        "name": "graph object panel textbox",
+        "type": "Texture"
+    },
+    {
+        "source": "GraphObjectPanel\\line_stroke_icons.png",
+        "texture-names": [
+            "continuous line icon",
+            "segmented line icon",
+            "pointed line icon"
+        ],
+        "type": "IndependentImagesSpriteSheet",
+        "sprite-width": 115,
+        "sprite-height": 24
+    }
+]

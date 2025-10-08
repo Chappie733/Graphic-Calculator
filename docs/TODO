@@ -1,0 +1,62 @@
+NOME:	
+	LIME
+		-> Lightweight Interactable Mathematics Environment
+
+
+PROGETTI FUTURI:
+	- Fare anche la sezione 3D
+		--> utilizzo di JOGL?
+
+IDEE:
+	- Cambiare la distanza nella x tra due punti che prendo sullo schermo per disegnare ogni funzione in base a quanto è
+	alta la derivata della funzione in quel tratto
+		--> la derivata si può stimare con il rapporto incrementale
+	
+	- Fare un comando per disegnare la derivata dal grafico, oltre che magari la funzione integrale
+	- Fare che si possano visualizzare più piani, come se fossero delle finestre
+		--> possibilità di metterli uno sopra l'altro tipo a livelli?
+
+		
+	- Mettere un sistema di FLAG nella GUI, per esempio quando viene premuto un pulsante, invece di avere gui.isClicked(), potrei avere
+	  una flag dal cui titolo so che è stato premuto un pulsante, un po' come il sistema di eventi di pygame, per ora questo non serve,
+	  ma più avanti con GUI più complesse potrebbe
+	  	--> conviene farlo solo se necessario, anche perché per ora sono riuscito a mantenere i Widgets indipendenti dall'oggetto GUI
+
+
+
+BUG CONOSCIUTI:
+	- a volte il cursore del color picker torna quello normale quando sto trascinando il mouse sulla color palette (non ho idea del perchè)
+
+	- Per qualche motivo mettere sommatorie dentro ad altre sommatorie o integrali dentro ad altri integrali non funziona
+			-> altri problemi di integrali/sommatorie:
+				- la precisione dovrebbe cambiare in base allo zoom se sono usati con una funzione, o magari aggiungere la possibilità
+					di impostarla manualmente
+				- Se l'integrale arriva fino a x non serve calcolare per ogni x il valore dell'integrale con un nuovo upperbound, forse
+					potrei sperare di ottimizzare il tutto tenendo in memoria il valore dell'integrale fino al punto x0, dove x0 è
+					il punto precedente che ho valutato per disegnare la funzione sullo schermo, così per trovare il punto successivo
+					dovrò solo approssimare l'integrale tra x0 e x
+				- se hanno un valore costante salvarsi il valore piuttosto che ricalcolarlo ogni volta, magari con un'accuratezza maggiore
+					--> in qualche modo devo determinare come capire quali variabili usa un'espressione, potrei fare lo stesso
+						processo usato in getValue() ma ogni volta che accedo a una variabile semplicemente mi salvo in un'altra lista
+						il fatto che ho provato ad accederci, in modo da sapere quali sono usate e quali no
+							: forse così potrei anche togliere stress dal programma, se con ogni funzione non devo richiamare ogni volta
+								getValue() su tutte le altre variabili o funzioni usate, ma solo su quelle che uso davvero
+	
+
+
+
+COSE DA FARE (NELL'ORDINE SEGNATO):
+	- Adattare il sistema di redo/undo alle nuove MathTextBox
+
+	- aggiungere uno slider per la densità della grid
+
+	- Mettere una griglia secondaria più piccola, anch'essa attivabile o disattivabile
+
+	- Considerare di passare come argomento a onEntryChange() il nome dell'entrata cambiata in modo da dover considerare solo quella
+	come possibile causa di problemi per la validità di ogni PlaneObject
+		--> isValid() dovrebbe comunque controllare tutte le variabili
+		
+	- Permettere l'utilizzo di una funzione già definita nella definizione di un altra
+		ex: dato 'f(x)=3x^2', permettere di definire 'g(x)=log(f(x))' in modo che sia equivalente a 'g(x)=log(3x^2)'
+		--> fare una funzione getValue(String[] params) che determina cosa succede quando si cerca di usare il valore di un PlaneObject?
+		

@@ -1,0 +1,2 @@
+https://commons.apache.org/proper/commons-math/userguide/overview.html
+XCas: http://www-fourier.ujf-grenoble.fr/~parisse/giac.html

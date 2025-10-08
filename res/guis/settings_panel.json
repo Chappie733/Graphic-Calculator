@@ -1,0 +1,264 @@
+{
+    "DESCRIPTION": "Menù di opzioni principale, in cui si arriva quando si preme la vite in basso nello schermo",
+    "widgets": [
+        {
+            "pos-x": 260,
+            "pos-y": 124,
+            "size-x": 1400,
+            "size-y": 784,
+            "priority": -1,
+            "name": "background",
+            "texture": "settings menu background",
+            "type": "Image"
+        },
+        {
+            "pos-x": 727,
+            "pos-y": 240,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "axes opacity slider",
+            "type": "Slider",
+            "value-name": "axes-opacity",
+            "min-val": 0,
+            "max-val": 255,
+            "value": 255
+        },
+        {
+            "pos-x": 801,
+            "pos-y": 284,
+            "size-x": 70,
+            "size-y": 35,
+            "name": "axes color button",
+            "type": "ColorButton"
+        },
+        {
+            "pos-x": 738,
+            "pos-y": 186,
+            "size-x": 230,
+            "size-y": 230,
+            "name": "axes color picker",
+            "type": "ColorPicker",
+            "enabled": false,
+            "value-name": "axes-color",
+            "priority": 1
+        },
+        {
+            "pos-x": 802,
+            "pos-y": 336,
+            "size-x": 65,
+            "size-y": 40,
+            "name": "axes horizontal tag textbox",
+            "type": "TextBox",
+            "value-name": "axes-horizontal-tag"
+        },
+        {
+            "pos-x": 802,
+            "pos-y": 388,
+            "size-x": 65,
+            "size-y": 40,
+            "name": "axes vertical tag textbox",
+            "type": "TextBox",
+            "value-name": "axes-vertical-tag"
+        },
+        {
+            "pos-x": 727,
+            "pos-y": 445,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "axes thickness slider",
+            "type": "Slider",
+            "value-name": "axes-thickness",
+            "min-val": 0,
+            "max-val": 10,
+            "value": 3,
+            "discrete": true
+        },
+        {
+            "pos-x": 814,
+            "pos-y": 495,
+            "size-x": 40,
+            "size-y": 40,
+            "name": "axes toggle tickbox",
+            "ticked": true,
+            "type": "TickBox",
+            "value-name": "axes-drawn"
+        },
+
+
+
+        {
+            "pos-x": 1372,
+            "pos-y": 240,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "grid opacity slider",
+            "type": "Slider",
+            "value-name": "main-grid-opacity",
+            "min-val": 0,
+            "max-val": 255,
+            "value": 30
+        },
+        {
+            "pos-x": 1446,
+            "pos-y": 284,
+            "size-x": 70,
+            "size-y": 35,
+            "name": "grid color button",
+            "type": "ColorButton"
+        },
+        {
+            "pos-x": 1383,
+            "pos-y": 186,
+            "size-x": 230,
+            "size-y": 230,
+            "name": "grid color picker",
+            "type": "ColorPicker",
+            "enabled": false,
+            "value-name": "main-grid-color",
+            "priority": 1
+        },
+        {
+            "pos-x": 1372,
+            "pos-y": 341,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "grid thickness slider",
+            "type": "Slider",
+            "value-name": "main-grid-thickness",
+            "min-val": 0,
+            "max-val": 4,
+            "value": 2
+        },
+        {
+            "pos-x": 1459,
+            "pos-y": 391,
+            "size-x": 40,
+            "size-y": 40,
+            "name": "grid toggle tickbox",
+            "ticked": true,
+            "type": "TickBox",
+            "value-name": "main-grid-enabled"
+        },      
+        {
+            "pos-x": 1397,
+            "pos-y": 438,
+            "size-x": 164,
+            "size-y": 40,
+            "name": "grid type droplist",
+            "type": "DropDownTextList",
+            "priority": 1,
+            "entries-texts": [
+                "Cartesian",
+                "Polar",
+                "Isometric"
+            ],
+            "entries-names": [
+                "CARTESIAN",
+                "POLAR",
+                "ISOMETRIC"
+            ],
+            "value-name": "main-grid-type"
+        },
+        {
+            "pos-x": 1459,
+            "pos-y": 543,
+            "size-x": 40,
+            "size-y": 40,
+            "name": "second grid toggle tickbox",
+            "ticked": true,
+            "type": "TickBox",
+            "value-name": "second-grid-enabled"
+        },
+        {
+            "pos-x": 1372,
+            "pos-y": 495,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "grid density slider",
+            "type": "Slider",
+            "value-name": "main-grid-density",
+            "min-val": 1,
+            "max-val": 4,
+            "value": 2,
+            "discrete": true
+        }, 
+        {
+            "pos-x": 1372,
+            "pos-y": 600,
+            "size-x": 215,
+            "size-y": 34,
+            "priority": 0,
+            "name": "secondary grid density slider",
+            "type": "Slider",
+            "value-name": "second-grid-density",
+            "min-val": 3,
+            "max-val": 6,
+            "value": 4,
+            "discrete": true
+        }, 
+
+
+        {
+            "pos-x": 858,
+            "pos-y": 653,
+            "size-x": 70,
+            "size-y": 35,
+            "name": "background color button",
+            "type": "ColorButton",
+            "color-red": 255,
+            "color-green": 255,
+            "color-blue": 255
+        },
+        {
+            "pos-x": 796,
+            "pos-y": 555,
+            "size-x": 230,
+            "size-y": 230,
+            "name": "background color picker",
+            "type": "ColorPicker",
+            "enabled": false,
+            "value-name": "background-color",
+            "priority": 1,
+            "picked-color-red": 240,
+            "picked-color-green": 240,
+            "picked-color-blue": 240,
+            "color-selected": true
+        },
+
+        {
+            "pos-x": 873,
+            "pos-y": 700,
+            "size-x": 40,
+            "size-y": 40,
+            "name": "mouse coordinates tickbox",
+            "ticked": true,
+            "type": "TickBox",
+            "value-name": "draw mouse coordinates"
+        },      
+
+
+        {
+            "pos-x": 852,
+            "pos-y": 816,
+            "size-x": 216,
+            "size-y": 54,
+            "textures": "close button",
+            "name": "close button",
+            "type": "Button"
+        }
+    ],
+    "behavior-components": [
+        {
+            "type": 0,
+            "offset-x": 0,
+            "offset-y": 932,
+            "slided": true,
+            "slide-time": 0.4
+        }
+    ]
+}
